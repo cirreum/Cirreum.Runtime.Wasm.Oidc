@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- The README's session monitoring sample used settings that no longer exist.
+
+### Updated
+
+- Updated NuGet packages (.NET 10.0.15 servicing wave). **`Cirreum.Runtime.Wasm` 5.0.0** arrives
+  with this release and is a breaking change for apps that use session monitoring: the
+  `SessionOptions` passed to `AddSessionMonitoring` has a new shape, and
+  `SessionActivityMonitor` is removed. See the `Cirreum.Runtime.Wasm` `MIGRATION-v5.md`.
+
 ## [2.0.9] - 2026-10-27
 
 ### Updated

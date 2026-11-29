@@ -222,10 +222,13 @@ This ensures authentication failures are detected early and explicitly.
 builder.AddOidcAuth(options => { /* ... */ })
     .AddSessionMonitoring(session =>
     {
-        session.IdleTimeout = TimeSpan.FromMinutes(30);
-        session.SessionTimeout = TimeSpan.FromHours(8);
+        session.Idle = new() { Timeout = TimeSpan.FromMinutes(30), Warning = TimeSpan.FromMinutes(3) };
+        session.Absolute = new() { Timeout = TimeSpan.FromHours(8) };
     });
 ```
+
+Place `<SessionExpirationDialog />` in the app's root component to show the warning and expiry
+prompts.
 
 Works identically for **static** and **dynamic** authentication.
 
