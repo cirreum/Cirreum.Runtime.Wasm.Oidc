@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.10] - 2026-11-29
+
 ### Fixed
 
 - The README's session monitoring sample used settings that no longer exist.
